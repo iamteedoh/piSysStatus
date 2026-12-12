@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """
 Raspberry Pi System Status Display for UCTRONICS Pi Rack OLED
 Displays: Temperature, Hostname, IP, CPU Load, Memory, Disk Space
